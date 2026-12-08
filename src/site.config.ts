@@ -5,7 +5,7 @@
 export const SITE = {
   title: "Leon Ross",
   description:
-    "Leon Ross — probabilistic machine learning for causal genetics. Computational Biology at Cambridge, previously J.P. Morgan.",
+    "Leon Ross — probabilistic machine learning for causal genetics. MPhil Computational Biology at Cambridge, previously J.P. Morgan. Notes on papers and techbio companies.",
   url: "https://leonross.me",
 
   // Email is split into two parts so the raw address never appears

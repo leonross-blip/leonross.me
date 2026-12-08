@@ -1,13 +1,13 @@
 ## Working on
 
-- **MPhil Computational Biology** at Cambridge: coursework, and setting up my research project for the year.
-- **Causal genes from human genetics**: learning the GWAS, eQTL and colocalisation toolkit, and how single-cell perturbation data can sharpen it.
-- **Experimental design for perturbation screens**: a research proposal on choosing which experiments to run when assays differ in cost and detail.
+- **MPhil Computational Biology at Cambridge** — Michaelmas coursework, and settling the research project for the year around causal gene discovery from human genetics.
+- **Experimental design for perturbation screens** — a research project with a PhD researcher at the Wellcome Sanger Institute on how to choose which experiments to run when each one costs money.
+- **PhD applications** for 2027 entry, mostly in statistical genetics and perturbation biology.
 
 ## Reading
 
-- Statistical genetics: colocalisation, fine-mapping, and the evidence that genetic support improves a drug target's odds.
-- Perturbation biology and active learning: which experiments still earn their cost.
+- Statistical genetics — colocalisation, fine-mapping, and the evidence that genetic support roughly doubles a drug target's odds of succeeding.
+- Perturbation biology and active learning — which experiments still earn their cost once a model can predict the rest.
 
 ## Looking for
 

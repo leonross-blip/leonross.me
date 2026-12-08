@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+import { Content as CvContent } from "../content/cv.md";
+---
+
+<Base title="CV" description="Leon Ross — CV.">
+  <h1>CV</h1>
+  <div class="cv">
+    <CvContent />
+  </div>
+  <p class="muted">
+    For a PDF or anything in more detail, <a href="/contact/">get in touch</a>.
+  </p>
+</Base>
+
+<style>
+  /* Tighten the spacing so the page reads as a CV rather than an article:
+     each role is a heading-free block of two short lines. */
+  .cv :global(h2) {
+    margin-top: 2.25rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 1.05rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+  .cv :global(p) {
+    margin: 0 0 1.1rem;
+  }
+</style>

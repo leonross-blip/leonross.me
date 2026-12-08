@@ -17,6 +17,13 @@ const date = post.data.date.toLocaleDateString("en-GB", {
   <p class="post-meta">
     <time datetime={post.data.date.toISOString().slice(0, 10)}>{date}</time>
     <span class="type-badge">{post.data.type}</span>
+    {
+      (post.data.status === "reading" || post.data.status === "tracking") && (
+        <span class="progress-badge">
+          {post.data.status === "reading" ? "reading in progress" : "tracking"}
+        </span>
+      )
+    }
   </p>
   <h2><a href={`/writing/${post.id}/`}>{post.data.title}</a></h2>
   <p class="muted">{post.data.summary}</p>
@@ -25,6 +32,13 @@ const date = post.data.date.toLocaleDateString("en-GB", {
 <style>
   .post-item {
     margin-bottom: 1.75rem;
+  }
+  .progress-badge {
+    font-size: 0.75rem;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    border: 1px dashed var(--border);
+    color: var(--muted);
   }
   .post-item h2 {
     font-size: 1.05rem;

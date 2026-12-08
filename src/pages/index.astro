@@ -4,25 +4,34 @@ import Base from "../layouts/Base.astro";
 import PostItem from "../components/PostItem.astro";
 import { SITE } from "../site.config";
 
-const posts = (await getCollection("posts"))
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
-  .slice(0, 3);
+// The home page shows finished pieces only — a note still marked "reading in
+// progress" or "tracking" belongs on /writing/, not in the shop window.
+const finished = (status?: string) => status === "read" || status === "written";
+const all = (await getCollection("posts")).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
+const posts = (all.filter((p) => finished(p.data.status)).length > 0
+  ? all.filter((p) => finished(p.data.status))
+  : all
+).slice(0, 3);
 ---
 
 <Base description={SITE.description}>
   <h1>Leon Ross</h1>
   <p>
-    I work on probabilistic machine learning for causal genetics: models that
-    identify which genes cause disease, so drug targets start from causal
-    evidence rather than correlation.
+    I work on probabilistic machine learning for causal genetics, building
+    models that find which genes cause disease so that drug targets start from
+    causal evidence rather than correlation.
   </p>
   <p>
-    I'm on the MPhil in Computational Biology at the University of Cambridge
-    (Fitzwilliam College). Before that: a First in Mathematics from the
-    University of Bristol, and investment banking at J.P. Morgan Cazenove.
+    I'm doing the MPhil in Computational Biology at Cambridge, after a First in
+    Mathematics from Bristol and a year and a half as an investment banking
+    analyst at J.P. Morgan Cazenove.
   </p>
   <p>
-    See <a href="/now/">what I'm doing now</a>, or
+    Notes on the papers I read and the companies I track are under
+    <a href="/writing/">writing</a>. See
+    <a href="/now/">what I'm doing now</a>, my <a href="/cv/">CV</a>, or
     <a href="/contact/">get in touch</a>.
   </p>
 

@@ -3,17 +3,21 @@
 #   oneLiner: one sentence on what it is
 #   github:   full URL to the repo (optional — omit the line to hide the link)
 #   status:   free text, e.g. "active", "paused", "done"
+- title: Experimental design for perturbation screens
+  oneLiner: Research project with a PhD researcher at the Wellcome Sanger Institute on choosing which perturbation experiments to run within a fixed budget. Proposal written, work in progress.
+  status: active
+
 - title: ml-from-scratch
-  oneLiner: Small machine learning builds written from scratch, each checked against a baseline.
+  oneLiner: Machine learning methods built from scratch and checked against a named baseline, starting with a feed-forward network in NumPy and PyTorch.
   github: https://github.com/leonross-blip/ml-from-scratch
   status: active
 
 - title: AlphaMissense literature review
-  oneLiner: Independent research analysing the AlphaMissense model, comparing ClinVar data with AlphaMissense predictions to explore strengths, weaknesses, and variant case studies.
+  oneLiner: Independent evaluation of DeepMind's missense pathogenicity predictor, tested against ankylosing spondylitis variants where the mechanism is a change in enzyme efficiency rather than loss of function.
   github: https://github.com/leonross-blip/Alphamissense-literature-review
   status: done
 
-- title: Rosalind Bioinformatics Portfolio
-  oneLiner: Solutions to Rosalind bioinformatics problems, developed for my application to the masters in Bioinformatics.
+- title: Rosalind bioinformatics portfolio
+  oneLiner: Solutions to the Rosalind bioinformatics problem set, written while applying for the MPhil.
   github: https://github.com/leonross-blip/Rosalind-Bioinformatics-Portfolio
   status: done

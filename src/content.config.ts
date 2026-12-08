@@ -13,6 +13,9 @@ const posts = defineCollection({
     date: z.coerce.date(),
     type: z.enum(["paper", "company"]),
     summary: z.string(),
+    // Optional reading/writing state, shown as a badge: a paper still being
+    // worked through, or a company profile that isn't a considered view yet.
+    status: z.enum(["read", "reading", "written", "tracking"]).optional(),
     link: z.string().url().optional(),
     tags: z.array(z.string()).default([]),
   }),
