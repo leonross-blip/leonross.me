@@ -3,19 +3,9 @@
 #   oneLiner: one sentence on what it is
 #   github:   full URL to the repo (optional — omit the line to hide the link)
 #   status:   free text, e.g. "active", "paused", "done"
-- title: perturb-policy-harness
-  oneLiner: Test bed for active-learning policies over perturbation screens.
-  github: https://github.com/leonross-blip/perturb-policy-harness
-  status: active
-
-- title: ml-bio-ladder
-  oneLiner: Three small ML-for-biology builds, each against a baseline.
-  github: https://github.com/leonross-blip/ml-bio-ladder
-  status: active
-
-- title: mlb-from-scratch
-  oneLiner: From-scratch implementations. # TODO: repo has no GitHub description yet — write a real one-liner here.
-  github: https://github.com/leonross-blip/mlb-from-scratch
+- title: ml-from-scratch
+  oneLiner: Small machine learning builds written from scratch, each checked against a baseline.
+  github: https://github.com/leonross-blip/ml-from-scratch
   status: active
 
 - title: AlphaMissense literature review

@@ -1,9 +1,7 @@
-I'm Leon Ross. I work at the intersection of machine learning, biology, and markets.
+I'm Leon Ross. I work on probabilistic machine learning for causal genetics: models that identify which genes cause disease, so that drug targets start from causal evidence rather than correlation.
 
-I'm currently doing an MPhil in Computational Biology at the University of Cambridge (Fitzwilliam College), focused on machine learning for perturbation biology: models of how cells respond to genetic and chemical perturbations, and how to use them to decide which experiments — and which drug targets — are worth pursuing. Right now that means building an [active-learning harness for perturbation screens](https://github.com/leonross-blip/perturb-policy-harness) and preparing a PhD application to the Wellcome Sanger Institute.
+I'm on the MPhil in Computational Biology at the University of Cambridge (Fitzwilliam College). My work this year combines human genetics (GWAS, eQTL and colocalisation) with single-cell perturbation data, alongside a project on experimental design: deciding which experiment is worth running next when each one costs money.
 
-Before Cambridge I read Mathematics at the University of Bristol, graduating with First Class Honours, and then spent time as an investment banking analyst at J.P. Morgan Cazenove. Banking taught me financial modelling and company analysis, and left me with a lasting interest in the business side of science: how early-stage research becomes a product, and who captures the value when discovery gets cheaper.
+Before Cambridge I read Mathematics at the University of Bristol, graduating with First Class Honours, and then worked as an investment banking analyst at J.P. Morgan Cazenove. Banking taught me financial modelling and company analysis, and left me with a lasting interest in the business side of science: how early-stage research becomes a product, and who captures the value when discovery gets cheaper.
 
-Those two threads — methods and markets — are what I write about. My working view is that most perturbation experiments will eventually be predicted rather than run, and the interesting questions are which predictions to trust, which experiments still earn their cost, and what that does to the economics of drug discovery. Notes on both the papers and the companies are on the [writing page](/writing/).
-
-Outside of work I'm usually reading, running, or arguing about whether a given techbio company has a moat.
+Those two threads, methods and markets, are what I write about. Notes on both the papers and the companies are on the [writing page](/writing/).

@@ -5,7 +5,7 @@
 export const SITE = {
   title: "Leon Ross",
   description:
-    "Leon Ross — MPhil Computational Biology at Cambridge. ML for perturbation biology, drug target discovery, and early-stage startups.",
+    "Leon Ross — probabilistic machine learning for causal genetics. Computational Biology at Cambridge, previously J.P. Morgan.",
   url: "https://leonross.me",
 
   // Email is split into two parts so the raw address never appears
@@ -19,7 +19,7 @@ export const SITE = {
 
   // Shown on the Contact page.
   openTo:
-    "Open to: ML x biology research collaborations, internships in techbio, and conversations with early-stage founders.",
+    "Open to: research collaborations in statistical genetics and target discovery, and conversations with early-stage founders.",
 
   // Privacy-friendly analytics via GoatCounter (https://www.goatcounter.com).
   // Leave empty ("") to keep analytics off. To enable, create a GoatCounter

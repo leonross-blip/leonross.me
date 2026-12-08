@@ -25,7 +25,7 @@ const tags = [...new Set(posts.flatMap((p) => p.data.tags))].sort();
       }
     </style>
   </noscript>
-  <div class="filters" data-filters>
+  <div class="filters" data-filters hidden={posts.length === 0}>
     <div class="filter-row" role="group" aria-label="Filter by type">
       <button data-type="all" aria-pressed="true">All</button>
       <button data-type="paper" aria-pressed="false">Papers</button>
@@ -57,6 +57,7 @@ const tags = [...new Set(posts.flatMap((p) => p.data.tags))].sort();
       ))
     }
   </div>
+  {posts.length === 0 && <p class="muted">First notes are being written up.</p>}
   <p class="muted" data-empty hidden>Nothing matches that filter.</p>
 </Base>
 
@@ -107,7 +108,7 @@ const tags = [...new Set(posts.flatMap((p) => p.data.tags))].sort();
       post.hidden = !(typeOk && tagOk);
       if (!post.hidden) shown++;
     }
-    empty.hidden = shown > 0;
+    empty.hidden = shown > 0 || posts.length === 0;
   }
 
   for (const btn of root.querySelectorAll<HTMLButtonElement>("[data-type]")) {
