@@ -10,7 +10,7 @@ tags: [perturbation, active-learning, llm-agents]
 
 > **Reading in progress.** Through the method and results; still to write up the comparison against hit-seeking acquisition rules on the one screen the two papers share.
 
-Throw the model away. Give an LLM the experimental set-up as text, ask for a batch of genes, show it the results, ask again. Five rounds of 128 genes, and it finds 21% more hits than the best Bayesian-optimisation baseline — 46% more when you count only hard, non-essential genes.
+The usual way to choose which genes to knock out next is to train a small model on the results so far and let a scoring rule rank what is left. This paper does away with the model entirely. An LLM is given the experimental set-up as text, asked for a batch of genes, shown the results, and asked again, for five rounds of 128 genes. It finds 21% more hits than the best of those scoring rules, and 46% more when only hard, non-essential genes are counted.
 
 The gene *name* is the whole representation. No covariates, no features, no embeddings; everything else is what the model already knows about that name. That is the sharpest contrast with the baselines, whose network sees each gene as a feature vector and knows nothing about what it is.
 

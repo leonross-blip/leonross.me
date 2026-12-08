@@ -10,7 +10,7 @@ tags: [perturbation, single-cell, generative-models]
 
 > **Reading in progress.** Through the method and the experiments; the generalisation analysis and the imaging results are still open.
 
-The diagnosis is clean. Flow-matching models for perturbation response always start from the same fixed Gaussian noise, so every condition is learned as a separate journey from the same starting point and nothing is shared between similar perturbations. The fix is to predict the starting distribution from the condition too, as a mixture whose modes depend on the perturbation descriptor. Similar perturbations then start close together, and an unseen one can be reached by a short correction from where its neighbours began.
+Flow matching trains a model to carry one distribution onto another along a learned path, and for perturbation response that means starting from random noise and ending at the population of cells a given perturbation produces. The diagnosis here is that these models always start from the same fixed noise, so every condition is learned as a separate journey from the same starting point and nothing is shared between similar perturbations. The fix is to predict the starting distribution from the condition too, as a mixture whose modes depend on the perturbation descriptor. Similar perturbations then start close together, and an unseen one can be reached by a short correction from where its neighbours began.
 
 ## What I want to know before I'd use it
 

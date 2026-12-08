@@ -6,7 +6,7 @@
 
 ## Reading
 
-- Statistical genetics — colocalisation, fine-mapping, and the evidence that genetic support roughly doubles a drug target's odds of succeeding.
+- Statistical genetics, in particular the methods for deciding whether a disease signal and a gene's activity are driven by the same underlying variant, and the evidence that genetic support roughly doubles a drug target's odds of succeeding.
 - Perturbation biology and active learning — which experiments still earn their cost once a model can predict the rest.
 
 ## Looking for

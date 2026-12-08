@@ -1,5 +1,5 @@
 ---
-title: "Perturb-ME, or: the cell sorter is already a policy"
+title: "The cell sorter is already an allocation policy"
 date: 2026-11-10
 type: paper
 status: read
@@ -8,7 +8,7 @@ link: https://doi.org/10.64898/2026.08.17.745330
 tags: [perturbation, single-cell, experimental-design]
 ---
 
-Genome-scale Perturb-seq spreads its cells evenly over about 20,000 genes, when in any one biological question only a handful of knockouts move the phenotype you care about. Regev's group at Genentech sort first: take the bottom and top 5% of cells by surface MHC-I, and sequence only those. Perturbations that move the marker pile up in the sorted bins and come back in tens to hundreds of cells, where an even spread would give about four.
+Perturb-seq knocks out a different gene in each cell of a pooled population and then sequences the RNA of every cell, so each perturbation comes back with a full expression profile rather than a single number. Run at genome scale it spreads its cells evenly over about 20,000 genes, when in any one biological question only a handful of knockouts move the phenotype you care about. Regev's group at Genentech sort first: take the bottom and top 5% of cells by surface MHC-I, and sequence only those. Perturbations that move the marker pile up in the sorted bins and come back in tens to hundreds of cells, where an even spread would give about four.
 
 ## The arithmetic is stronger than their pitch
 
@@ -18,11 +18,11 @@ What makes the sort work as an allocation rule is that the cheap measurement is 
 
 ## Two things I'd push back on
 
-**"Screens are too expensive" is a contestable pitch.** Replogle ran genome-wide Perturb-seq in K562 with 2.5 million cells in 2022. Scarcity is only irreducible where the cells themselves are limited — iPSC-derived, primary, in vivo — or the readout is expensive per unit, or the space is combinatorial, or each round takes weeks whatever the budget. That last one is the only thing money cannot buy away. Pitch scarcity, not cost.
+**"Screens are too expensive" is a contestable pitch.** Replogle ran genome-wide Perturb-seq in K562 with 2.5 million cells in 2022. Scarcity is only irreducible where the cells themselves are limited — iPSC-derived, primary, in vivo — or the readout is expensive per unit, or the space is combinatorial, or each round takes weeks whatever the budget. That last one is the only thing money cannot buy away, which is why the honest motivation for this kind of work is scarcity rather than cost.
 
 **The survivorship problem is worse than missing data.** Their modules include ribosome and proteasome genes. Those cells are present *because the edit failed to work properly*. So the measured effect for an essential gene is a diluted version of the real one, diluted by an unknown and gene-specific amount. If a surrogate model is trained on data censored at the top end, its view of the effect-size distribution is wrong precisely in the tail — which is the region an acquisition function cares about. It would systematically under-predict the biggest hits.
 
-They also criticise manual literature review for familiarity bias, then hand interpretation to a system that is by construction literature-grounded. The sharper statement is that the screen is genuinely unbiased — anything that moves the marker gets in, however obscure — and the bias re-enters only at the last step. Unbiased data, laundered through a biased interpreter.
+They also criticise manual literature review for familiarity bias, then hand interpretation to a system that is by construction literature-grounded. The sharper statement is that the screen itself is genuinely unbiased, because anything that moves the marker gets in however obscure it is, and the bias only re-enters at the final step where the modules are read against the existing literature. How much that costs you depends on the model and on what it can reach.
 
 ## The thing worth carrying
 

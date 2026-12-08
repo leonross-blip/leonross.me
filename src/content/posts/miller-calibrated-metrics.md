@@ -8,11 +8,11 @@ link: https://doi.org/10.1038/s41587-026-03307-w
 tags: [perturbation, single-cell, benchmarking]
 ---
 
-In a wet lab you would not trust an assay that cannot tell a positive control from a negative one. Miller and colleagues at Shift Bioscience point out that perturbation benchmarks have been doing exactly that for years, and then ask every metric the obvious question.
+A perturbation model takes an instruction like "knock down gene X in these cells" and predicts the whole expression profile that would result, meaning roughly two thousand numbers, one per gene. Benchmarks score that prediction against the real measured profile. In a wet lab you would not trust an assay that cannot tell a positive control from a negative one, and Miller and colleagues at Shift Bioscience point out that these benchmarks have been doing exactly that for years.
 
 The negative control was always there, under a different name. The mean baseline — predict the average perturbed profile, the same vector whatever gene you knocked down — provably contains no perturbation-specific information. It is the floor. What was missing was a ceiling: how well could *anyone* do on this data, given its noise?
 
-## The move
+## Building a ceiling
 
 Their positive control is almost embarrassingly simple. Take all the cells that got perturbation X, split them at random in half, and use the average of half A as the "prediction" for half B. Same biology, independent noise. No prediction can honestly beat that, because every prediction is scored against half B and inherits the same noise.
 
@@ -20,7 +20,7 @@ Then the fun part. On Replogle's K562 data, where a typical perturbation moves a
 
 The fix is to blend the two gene by gene, weighted by the probability that the gene is differentially expressed at all. Perturbed genes take the duplicate's value, unchanged genes take the mean baseline's. That blend is the ceiling the rest of the paper uses.
 
-With a floor and a ceiling you can finally score the metric itself: what fraction of the gap between knowing nothing and knowing everything does this metric actually use? MSE and Pearson on the change from control sit near zero on most datasets. They are broken rulers.
+With a floor and a ceiling in place you can finally score the metric itself, by asking what fraction of the gap between knowing nothing and knowing everything that metric actually uses. On most of their datasets the two measures everyone reports, mean squared error and the correlation with the change from control, use almost none of it, which means a model's score on them carries very little information about whether it learned anything.
 
 ## What it changes about Ahlmann-Eltze
 
